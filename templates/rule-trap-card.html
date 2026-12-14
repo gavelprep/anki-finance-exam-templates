@@ -1,0 +1,20 @@
+<!-- FRONT TEMPLATE (paste into Anki Front Template) -->
+<div class="gp-card">
+  {{#ExamDomain}}<div class="gp-domain">{{ExamDomain}}</div>{{/ExamDomain}}
+  <div class="gp-prompt">{{Prompt}}</div>
+</div>
+
+<!-- BACK TEMPLATE (paste into Anki Back Template) -->
+<div class="gp-card">
+  {{#ExamDomain}}<div class="gp-domain">{{ExamDomain}}</div>{{/ExamDomain}}
+  <div class="gp-prompt gp-prompt-muted">{{Prompt}}</div>
+  <hr class="gp-divider" />
+  <div class="gp-label">Rule / Answer</div>
+  <div class="gp-answer">{{Answer}}</div>
+  {{#CommonTrap}}
+  <div class="gp-trap">
+    <div class="gp-trap-label">Common Exam Trap</div>
+    <div>{{CommonTrap}}</div>
+  </div>
+  {{/CommonTrap}}
+</div>
