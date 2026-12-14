@@ -1,0 +1,117 @@
+/* Mobile-First Anki Card Styling (Light + Night Mode) by Gavel Prep */
+.card {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 18px;
+  line-height: 1.55;
+  color: #151f37;
+  background-color: #fbfaf7;
+  margin: 0;
+  padding: 18px 16px;
+  text-align: left;
+}
+
+.gp-card {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 14px;
+  background: #ffffff;
+  border: 1px solid #dbdcd9;
+}
+
+.gp-domain {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #78551f;
+  margin-bottom: 10px;
+}
+
+.gp-prompt {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.gp-prompt-muted {
+  font-size: 16px;
+  font-weight: 500;
+  color: #4f596a;
+}
+
+.gp-divider {
+  border: 0;
+  border-top: 1px solid #dbdcd9;
+  margin: 16px 0;
+}
+
+.gp-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #4f596a;
+  margin-bottom: 6px;
+}
+
+.gp-answer {
+  font-size: 18px;
+  color: #151f37;
+}
+
+.gp-trap {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #fdf6e7;
+  border-left: 4px solid #b6893a;
+  font-size: 15px;
+}
+
+.gp-trap-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #78551f;
+  margin-bottom: 4px;
+}
+
+/* AnkiMobile / AnkiDroid Night Mode */
+.nightMode.card,
+.night_mode .card {
+  color: #f3f4f6;
+  background-color: #0f172a;
+}
+
+.nightMode .gp-card,
+.night_mode .gp-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+.nightMode .gp-domain,
+.night_mode .gp-domain,
+.nightMode .gp-trap-label,
+.night_mode .gp-trap-label {
+  color: #f4cf8b;
+}
+
+.nightMode .gp-prompt-muted,
+.night_mode .gp-prompt-muted,
+.nightMode .gp-label,
+.night_mode .gp-label {
+  color: #94a3b8;
+}
+
+.nightMode .gp-answer,
+.night_mode .gp-answer {
+  color: #f8fafc;
+}
+
+.nightMode .gp-trap,
+.night_mode .gp-trap {
+  background: #272318;
+  border-left-color: #f4cf8b;
+}
